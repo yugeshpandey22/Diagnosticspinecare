@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# Ensure we don't rewrite actual files or directories
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route /blog/{slug} to router.php
+RewriteRule ^blog/([^/]+)/?$ router.php?blog_slug=$1 [L,QSA]
+
+# Route everything else to router.php
+RewriteRule ^([^/]+)/?$ router.php?slug=$1 [L,QSA]

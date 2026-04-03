@@ -1,0 +1,4 @@
+Diagnostic Log:
+Tables: admin, blogs, categories, services, site_logo, sliders, testimonials, users
+Services column 'services_name' already correct or table missing.
+Ensured site_logo table exists.

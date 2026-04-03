@@ -1,0 +1,208 @@
+[27-Feb-2026 22:46:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'spine')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[27-Feb-2026 22:51:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'lovtahut_spine'@'localhost' (using password: YES) in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(49): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(68): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[28-Feb-2026 12:30:28 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(94): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[28-Feb-2026 15:01:29 UTC] PHP Warning:  Undefined variable $conn in /home3/lovtahut/public_html/index.php on line 137
+[28-Feb-2026 15:01:29 UTC] PHP Fatal error:  Uncaught TypeError: mysqli_query(): Argument #1 ($mysql) must be of type mysqli, null given in /home3/lovtahut/public_html/index.php:137
+Stack trace:
+#0 /home3/lovtahut/public_html/index.php(137): mysqli_query(NULL, 'SELECT * FROM s...')
+#1 {main}
+  thrown in /home3/lovtahut/public_html/index.php on line 137
+[01-Mar-2026 20:53:47 UTC] PHP Warning:  include(treatment.php): Failed to open stream: No such file or directory in /home3/lovtahut/public_html/router.php on line 33
+[01-Mar-2026 20:53:47 UTC] PHP Warning:  include(): Failed opening 'treatment.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/lovtahut/public_html/router.php on line 33
+[01-Mar-2026 20:53:56 UTC] PHP Warning:  include(treatment.php): Failed to open stream: No such file or directory in /home3/lovtahut/public_html/router.php on line 33
+[01-Mar-2026 20:53:56 UTC] PHP Warning:  include(): Failed opening 'treatment.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/lovtahut/public_html/router.php on line 33
+[01-Mar-2026 20:53:57 UTC] PHP Warning:  include(treatment.php): Failed to open stream: No such file or directory in /home3/lovtahut/public_html/router.php on line 33
+[01-Mar-2026 20:53:57 UTC] PHP Warning:  include(): Failed opening 'treatment.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/lovtahut/public_html/router.php on line 33
+[01-Mar-2026 20:54:07 UTC] PHP Warning:  include(treatment.php): Failed to open stream: No such file or directory in /home3/lovtahut/public_html/router.php on line 33
+[01-Mar-2026 20:54:07 UTC] PHP Warning:  include(): Failed opening 'treatment.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/lovtahut/public_html/router.php on line 33
+[02-Mar-2026 07:09:18 UTC] PHP Warning:  include(treatment.php): Failed to open stream: No such file or directory in /home3/lovtahut/public_html/router.php on line 33
+[02-Mar-2026 07:09:18 UTC] PHP Warning:  include(): Failed opening 'treatment.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/lovtahut/public_html/router.php on line 33
+[02-Mar-2026 07:09:19 UTC] PHP Warning:  include(treatment.php): Failed to open stream: No such file or directory in /home3/lovtahut/public_html/router.php on line 33
+[02-Mar-2026 07:09:19 UTC] PHP Warning:  include(): Failed opening 'treatment.php' for inclusion (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home3/lovtahut/public_html/router.php on line 33
+[02-Mar-2026 12:22:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[04-Mar-2026 02:00:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[04-Mar-2026 02:00:36 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[04-Mar-2026 02:01:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[04-Mar-2026 23:11:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[08-Mar-2026 17:39:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[08-Mar-2026 17:39:37 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[11-Mar-2026 07:12:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[11-Mar-2026 07:12:55 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[11-Mar-2026 07:13:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[11-Mar-2026 10:17:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[11-Mar-2026 10:18:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[12-Mar-2026 14:34:43 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[13-Mar-2026 11:02:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/404.php(5): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[13-Mar-2026 13:34:48 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[13-Mar-2026 15:30:11 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[13-Mar-2026 15:30:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[13-Mar-2026 15:31:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/blog.php(48): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[13-Mar-2026 18:42:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/404.php(5): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[15-Mar-2026 10:37:12 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/index.php(131): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[17-Mar-2026 05:30:19 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/terms-and-conditions.php(16): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[17-Mar-2026 05:30:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[17-Mar-2026 05:30:41 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[17-Mar-2026 08:30:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(26): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/404.php(5): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[22-Mar-2026 02:09:10 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/router.php(2): include_once('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[23-Mar-2026 13:30:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/inc/header.php(43): include_once('/home3/lovtahut...')
+#2 /home3/lovtahut/public_html/404.php(5): include('/home3/lovtahut...')
+#3 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3

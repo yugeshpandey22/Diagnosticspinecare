@@ -1,0 +1,35 @@
+Options -MultiViews
+RewriteEngine On
+
+# Exclude back-end directory from all rewrite rules
+RewriteRule ^back-end/ - [L]
+
+
+# 1. Redirect .php requests to clean URLs (301)
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+(.+)\.php[\s?] [NC]
+RewriteCond %{REQUEST_URI} !^/PHPMailer/ [NC]
+RewriteRule ^ /%1 [R=301,L,NE]
+
+# 2. Serve .php files internally for clean URLs
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*?)$ $1.php [L]
+
+# 3. Existing Stacking / Router Logic
+# Ensure actual files or directories are served directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Route /blog/{slug} to router.php
+RewriteRule ^blog/([^/]+)/?$ router.php?blog_slug=$1 [L,QSA]
+
+# Route all other root slugs to router.php
+RewriteRule ^([^/]+)/?$ router.php?slug=$1 [L,QSA]
+
+# 4. Custom 404 Page
+ErrorDocument 404 /404.php
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# This domain inherits the “PHP” package.
+# php -- END cPanel-generated handler, do not edit

@@ -1,0 +1,12 @@
+[09-Mar-2026 16:04:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/back-end/insert/services.php(6): include('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
+[09-Mar-2026 16:04:20 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Too many connections in /home3/lovtahut/public_html/back-end/config.php:3
+Stack trace:
+#0 /home3/lovtahut/public_html/back-end/config.php(3): mysqli_connect('localhost', 'lovtahut_spine', Object(SensitiveParameterValue), 'lovtahut_newspi...')
+#1 /home3/lovtahut/public_html/back-end/insert/services.php(6): include('/home3/lovtahut...')
+#2 {main}
+  thrown in /home3/lovtahut/public_html/back-end/config.php on line 3
